@@ -1,0 +1,12 @@
+Reference to Render
+
+Reference to Render is an AI agent skill for designing responsive web
+interfaces. It helps an agent turn a screenshot or an existing screen
+into layout decisions that support a specific user task.
+
+The agent reuses project components, builds a preview, and checks whether
+people can complete the task on mobile and desktop. For example, if a
+dashboard highlights overdue orders, the agent checks that a user can
+identify one and open the correct order using the keyboard.
+
+See README.md for an example prompt and SKILL.md for the full workflow.
